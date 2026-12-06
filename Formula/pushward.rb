@@ -1,8 +1,8 @@
 class Pushward < Formula
   desc "Command-line client for PushWard notifications, Live Activities and widgets"
   homepage "https://github.com/mac-lucky/pushward-cli"
-  url "https://github.com/mac-lucky/pushward-cli/archive/refs/tags/v1.20.0.tar.gz"
-  sha256 "1020ed6395e958b87c86f27ffd3e149b1cf654ab36dc0004070ed200af92c2ce"
+  url "https://github.com/mac-lucky/pushward-cli/archive/refs/tags/v1.21.0.tar.gz"
+  sha256 "4b2117dedbb69985e28e4da4603b7894f97ed51fc70e1660ebdfab8f82b55f8d"
   license "MIT"
   head "https://github.com/mac-lucky/pushward-cli.git", branch: "main"
 
