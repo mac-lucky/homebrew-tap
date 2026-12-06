@@ -7,11 +7,11 @@ class Pushward < Formula
   head "https://github.com/mac-lucky/pushward-cli.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/mac-lucky/homebrew-tap/releases/download/pushward-1.19.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "3540b736383758ac16b3caee951faed8834734549bed231cdfbd42272b138da1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "e5528a74a2fd491b5b6d5878843ecb9c8999b1d2135334f691c04301dc01ae3f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "8fe00764d543a1ab231ac576ad016b39beab388220803b827f8f9ab7cbde4721"
-    sha256 cellar: :any,                 x86_64_linux:  "2d2548bd1f574035475c84771f56d9998b52f7e0021c622f242c4b6143ab2e4b"
+    root_url "https://github.com/mac-lucky/homebrew-tap/releases/download/pushward-1.20.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "8767d0bd7659503383817a3861fcbb2a52d9927b434c63f19d1c00702d72b78f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "9020cd72484e48cc56c63d565adca7d96ea423a72b2cd96173588e5ff1a9c5cb"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "006bb6f36c54007675405afef8fa28ab964fa72646fbffd7a52291f6aacf97dc"
+    sha256 cellar: :any,                 x86_64_linux:  "81ea2bfc06c26ec3dd06120e65671917937faec9648f50659e0b83066dd9d424"
   end
 
   depends_on "go" => :build
